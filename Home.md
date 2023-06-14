@@ -3,4 +3,4 @@
 </div>
 
 
-# 환영합니다. BIBOT WebView 위키입니다.
+# 환영합니다. BIBOT User Application 위키입니다.
