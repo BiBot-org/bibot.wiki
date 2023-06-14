@@ -1,6 +1,6 @@
 <h1>⏱version</h1>
 <details>
-<summary><h2>🕛0.0.1</h2></summary>
+<summary><h2>🕛1.0.0</h2></summary>
 <ul>
 <li><h3><a href="https://github.com/BiBot-org/bibot/wiki/Git-%EC%BB%A8%EB%B2%A4%EC%85%98">🔗 Git 컨벤션</a></h3></li>
  
